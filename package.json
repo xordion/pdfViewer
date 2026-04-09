@@ -1,6 +1,7 @@
 {
-  "name": "pdf-viewer",
-  "version": "0.1.1",
+  "name": "@amory_wooh/pdf-viewer",
+  "version": "0.1.0",
+  "author": "haydenwu@protonmail.com",
   "description": "Standalone PDF viewer component with OCR search and keyword highlight.",
   "license": "MIT",
   "main": "dist/index.js",
@@ -18,6 +19,9 @@
     "dist",
     "README.md"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsup",

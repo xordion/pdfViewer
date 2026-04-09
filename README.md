@@ -29,6 +29,7 @@ The demo page is only for local preview and is not included in the published pac
 ### Publishing
 
 For npm publishing workflow and release commands, see `PUBLISHING.md`.
+The npm package name is `@amory_wooh/pdf-viewer`.
 
 ## 中文
 
@@ -57,3 +58,4 @@ For npm publishing workflow and release commands, see `PUBLISHING.md`.
 ### 发布说明
 
 npm 发布流程和版本发布命令见 `PUBLISHING.md`。
+npm 包名为 `@amory_wooh/pdf-viewer`。

@@ -9,6 +9,12 @@ This package is configured to publish only the library artifacts listed in `pack
 
 The local demo page and source-only development files are not included in the published package.
 
+The npm package name is:
+
+```bash
+@amory_wooh/pdf-viewer
+```
+
 ## Pre-publish checks
 
 Before publishing, run:
@@ -39,6 +45,16 @@ Each command will:
 2. create a Git tag through `npm version`
 3. publish the package using the current npm registry configuration
 
+For npmjs.com, this package is configured with:
+
+```json
+{
+  "publishConfig": {
+    "access": "public"
+  }
+}
+```
+
 ## Registry selection
 
 This repository does not hardcode `publishConfig.registry` in `package.json`.
@@ -50,3 +66,13 @@ The effective publish target comes from your npm configuration, such as:
 - command-line `--registry`
 
 If you want to publish to a different registry later, change your npm config instead of changing the package metadata.
+
+## Note about the current version
+
+If a previous publish attempt already created a local version bump or Git tag, do not run another `release:*` command immediately unless you really want the next version number.
+
+If the version is already correct, publish directly with:
+
+```bash
+npm publish
+```

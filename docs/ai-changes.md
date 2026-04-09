@@ -1,5 +1,19 @@
 # AI Changes
 
+## 2026-04-09 18:31 CST
+
+- Summary: Updated the npm package scope to match the actual npm account `amory_wooh`.
+- Files/Modules: `package.json`, `tests/package.test.ts`, `PUBLISHING.md`, `README.md`, `docs/ai-changes.md`
+- Key Logic/Decisions: Replaced the placeholder scope with the verified npm username so public npm publishing can target an owned scope.
+- Key Logic/Decisions: Kept `publishConfig.access = public` unchanged because scoped packages on npmjs require explicit public access for free/public publishing.
+
+## 2026-04-09 18:22 CST
+
+- Summary: Switched npm publishing metadata to the scoped public package name `@hongwu/pdf-viewer` for npmjs publication.
+- Files/Modules: `package.json`, `PUBLISHING.md`, `README.md`, `tests/package.test.ts`, `docs/ai-changes.md`
+- Key Logic/Decisions: Added `publishConfig.access = public` so the scoped package can publish to npmjs as a public package.
+- Key Logic/Decisions: Documented that the current version may already have been bumped locally by an earlier failed publish attempt, so direct `npm publish` may be preferable to another release script.
+
 ## 2026-04-09 18:10 CST
 
 - Summary: Added npm publishing scripts and release documentation without hardcoding a publish registry in package metadata.

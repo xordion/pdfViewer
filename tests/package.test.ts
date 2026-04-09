@@ -4,6 +4,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 type PackageJson = {
+  name?: string;
   files?: string[];
   scripts?: Record<string, string>;
   publishConfig?: {
@@ -24,9 +25,10 @@ describe("package metadata", () => {
     expect(packageJson.files).toEqual(["dist", "README.md"]);
   });
 
-  it("defines publish validation scripts without forcing a registry", () => {
+  it("defines npmjs publishing metadata for the scoped package", () => {
     const packageJson = readPackageJson();
 
+    expect(packageJson.name).toBe("@amory_wooh/pdf-viewer");
     expect(packageJson.scripts?.prepublishOnly).toBe(
       "npm run test && npm run build && npm run publish:check"
     );
@@ -40,6 +42,6 @@ describe("package metadata", () => {
     expect(packageJson.scripts?.["release:major"]).toBe(
       "npm version major && npm publish"
     );
-    expect(packageJson.publishConfig).toBeUndefined();
+    expect(packageJson.publishConfig).toEqual({ access: "public" });
   });
 });
