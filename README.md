@@ -21,6 +21,15 @@
 
 This repository is currently in its initialization stage and will continue to grow around the PDF viewing and OCR search experience.
 
+### Local Demo
+
+Run `npm run dev` to open the local demo page for development and manual verification.
+The demo page is only for local preview and is not included in the published package.
+
+### Publishing
+
+For npm publishing workflow and release commands, see `PUBLISHING.md`.
+
 ## 中文
 
 ### 项目简介
@@ -39,3 +48,12 @@ This repository is currently in its initialization stage and will continue to gr
 ### 当前状态
 
 目前仓库处于初始化阶段，后续会围绕 PDF 阅读与 OCR 搜索体验持续完善。
+
+### 本地 Demo
+
+执行 `npm run dev` 可以启动本地 demo 页面，用于开发联调和手动验证。
+该 demo 仅用于本地预览，不会被打包进发布产物。
+
+### 发布说明
+
+npm 发布流程和版本发布命令见 `PUBLISHING.md`。
